@@ -1,7 +1,6 @@
 Here are some examples:
 
 ```go
-
 package main
 
 import (
@@ -20,6 +19,8 @@ func main() {
 		panic(err)
 	}
 
+	// refresh the token
+	// i dont know where youre supposed to get the session token from
 	// err := goeasistent.RefreshToken(session_token)
 
 	// Get Child data
@@ -40,6 +41,10 @@ func main() {
 	OTTFtimetable := goea.ComposeOTTF(timetable)
 
 	fmt.Println(OTTFtimetable)
-}
 
+	// Get JSON string of the timetable
+	timetableJSON := goea.ComposeOTTFJsonString(timetable)
+
+	fmt.Println(timetableJSON)
+}
 ```
